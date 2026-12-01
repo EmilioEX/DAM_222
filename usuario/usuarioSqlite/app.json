@@ -4,11 +4,11 @@
     "slug": "e-r-g",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/nintendo-64.png",
+    "icon": "./assets/nintendo_64.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/nintendo-64.png",
+      "image": "./assets/nintendo_64.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
