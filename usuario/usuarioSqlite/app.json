@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "repa2",
-    "slug": "repa2",
+    "name": "P23: Emilio R.G.",
+    "slug": "e-r-g",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/splash-icon.png",
+    "icon": "./assets/nintendo-64.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/nintendo-64.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -20,7 +20,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.emilioerg.erg"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -28,6 +29,16 @@
     "plugins": [
       "expo-router",
       "expo-sqlite"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "26a217c8-52a6-4704-b13f-d05cae43742c"
+      }
+    }
   }
 }
